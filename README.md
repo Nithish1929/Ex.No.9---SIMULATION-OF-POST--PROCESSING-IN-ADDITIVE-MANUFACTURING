@@ -42,8 +42,8 @@
 ## Heat Treatment of 3D printed part
 <img width="356" height="157" alt="Screenshot 2026-12-08 152250" src="https://github.com/user-attachments/assets/5b7bd417-a14e-4d2b-80f1-06dcfe35066b" />
 
-### Name: ABIMANYU R
-### Register Number: 26018966
+### Name: NITHISH S
+### Register Number: 26018345
 
 ## Result: 
 ### Thus the simulation on the Postprocessing in additive manufacturing is completed.
